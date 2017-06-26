@@ -6,8 +6,9 @@ USER
 4. From the search page, they can click on the link in each of the search results to navigate to a details page. (For songs, the details page is the artist page).
 5. In the side bar on the profile page (and a few other pages), a User can see all of the playlists that belong to them, and all of the playlists that they follow. 
 6. A User can see the public playlists of other users by navigating to their profile page. There they can follow/unfollow the other user's playlists.
-7. A User can navigate to another User's page and choose to follow them. If a User is already following another user, there is an option to unfollow.
+7. A User can navigate to another User's page and choose to follow them. If a User is already following another user, there is an option to unfollow. 
 8. In the navbar, there is a button that says create a playlist which allows Users to create a playlist.
+9. A User can view all of the users that they are following on their own profile (underneath their own public playlists), and then can navigate to the profile of their followers and who they follow from there. 
 
 DOMAIN OBJECT
 --------------
